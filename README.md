@@ -2,7 +2,7 @@
   <img src="https://i.postimg.cc/Y2h8N7Xm/ok.png" alt="dieg png">
 </p>
 <p align="center">
-  hi. please look at my <a href="https://itazura-tenshi.atabook.org/">atabook</a> ok thanks
+  hi. please look at my <a href="https://itazura-tenshi.atabook.org/">atabook</a> and <a href="https://itazuratenshi.straw.page">straw</a> ok thanks
 </p>
 <p align="center">
 <details>
