@@ -1,8 +1,13 @@
 <p align="center">
-  <img src="https://i.postimg.cc/Y2h8N7Xm/ok.png" alt="dieg png">
-</p>
+  <img src="https://myimgs.org/storage/images/99409/Untitled180_20261207002755.png" alt="graphic made by @phiIemon!" style="width: 450px; height: auto;">
 <p align="center">
-  hi. please look at my <a href="https://itazura-tenshi.atabook.org/">atabook</a> and <a href="https://itazuratenshi.straw.page">straw</a> ok thanks
+<a href="https://itazura-tenshi.atabook.org/">
+  <img src="https://myimgs.org/storage/images/99467/Untitled2651_202612072119411.png" alt="ata" style="width: 350px; height: auto;">
+</a>
+  <a href="https://itazuratenshi.straw.page/">
+  <img src="https://myimgs.org/storage/images/99468/Untitled2651_202612072119271.png" alt="straw" style="width: 340px; height: auto;">
+</a>
+
 </p>
 <p align="center">
 <details>
