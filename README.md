@@ -16,7 +16,7 @@
       <p>iwc: -14 or 25+, boyfriend to death fans. PLS lmk if anything i say makes you uncomfy</p>
    <p>usually with friends, i sometimes struggle with tone so tonetags would be appreciated, i respond best to whispers! c+h is ok</p>
   <p> i like jjba sbrverse, ocs, greek mythology, pjo, classical music, horses and pigeons </a>
-  <p> THANK U SO MUCH SUNNY FOR HELPING ME WITH THE CODE OMG. thank u matty for making the graphic!!! LICKS </p>
+  <p> THANK U SO MUCH SUNNY FOR HELPING ME WITH THE CODE OMG. thank u matty for making like my whole entire layout LICKS </p>
   <p> art credits: yaoluena on x </p>
  </details>
 </p>
