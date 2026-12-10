@@ -2,10 +2,10 @@
   <img src="https://myimgs.org/storage/images/99409/Untitled180_20261207002755.png" alt="graphic made by @phiIemon!" style="width: 450px; height: auto;">
 <p align="center">
 <a href="https://itazura-tenshi.atabook.org/">
-  <img src="https://myimgs.org/storage/images/99467/Untitled2651_202612072119411.png" alt="ata" style="width: 320px; height: auto;">
+  <img src="https://myimgs.org/storage/images/101843/Untitled2651_20261209041209.png" alt="ata" style="width: 320px; height: auto;">
 </a>
   <a href="https://itazuratenshi.straw.page/">
-  <img src="https://myimgs.org/storage/images/99468/Untitled2651_202612072119271.png" alt="straw" style="width: 310px; height: auto;">
+  <img src="https://myimgs.org/storage/images/101844/Untitled2651_20261209041138.png" alt="straw" style="width: 305px; height: auto;">
 </a>
 
 </p>
