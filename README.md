@@ -12,8 +12,8 @@
 <p align="center">
 <details>
     <summary>ponytown info</h3></summary>
-      <p>i don't really have a dni per se so i guess just don't befriend me if you fit the basic dni criteria</p>
-      <p>iwc: -14 or 25+, boyfriend to death fans. PLS lmk if anything i say makes you uncomfy</p>
+      <p>i don't really have a dni per se so i guess just don't befriend me if you fit the basic dni criteria or if you like btd/tpof</p>
+      <p>iwc: -15 or 21+, PLS lmk if anything i say makes you uncomfy</p>
    <p>usually with friends, i sometimes struggle with tone so tonetags would be appreciated, i respond best to whispers! c+h is ok</p>
   <p> i like jjba sbrverse, ocs, greek mythology, pjo, classical music, horses and pigeons </a>
   <p> THANK U SO MUCH SUNNY FOR HELPING ME WITH THE CODE OMG. thank u matty for making like my whole entire layout LICKS </p>
