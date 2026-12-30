@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://myimgs.org/storage/images/99409/Untitled180_20261207002755.png" alt="graphic made by @phiIemon!" style="width: 400px; height: auto;">
   <p align="center">
-  art by yaoleuna on x ┊ graphic by matty
+  art by yaoluena on x ┊ graphic by matty
   <div align="center">
   <details>
     <summary>awards</summary>
